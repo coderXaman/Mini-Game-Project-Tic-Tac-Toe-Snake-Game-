@@ -62,3 +62,4 @@ Ensure you have a C++ compiler (like `g++`) installed on your system.
 - `TicTacToe.h` & `TicTacToe.cpp`: Class, rules, and minimax AI solver.
 - `Snake.h` & `Snake.cpp`: Class, rendering loop, and input handlers.
 - `Colors.h`: ANSI escapes for clean styling.
+
